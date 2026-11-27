@@ -1,0 +1,9 @@
+dataset,comparison,raw_p,holm_p_dataset,cohens_dz,holm_p_experiment,sig_dataset,sig_experiment
+Sylhet,S2 vs S5,0.6375,1.0,-0.0107,1.0,False,False
+Sylhet,S3 vs S5,0.5064,1.0,-0.1365,1.0,False,False
+PIMA,S2 vs S5,0.4654,0.7586,-0.2008,1.0,False,False
+PIMA,S3 vs S5,0.1485,0.4456,-0.3053,1.0,False,False
+Breast Cancer,S2 vs S5,0.7652,1.0,-0.0341,1.0,False,False
+Breast Cancer,S3 vs S5,0.7781,1.0,0.0759,1.0,False,False
+Heart Disease,S2 vs S5,0.3219,0.3219,0.2112,1.0,False,False
+Heart Disease,S3 vs S5,0.025,0.0998,0.4851,0.1997,False,False

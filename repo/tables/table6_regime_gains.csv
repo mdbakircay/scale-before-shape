@@ -1,0 +1,5 @@
+dataset,n_regime1,regime1_gain,n_regime2,regime2_gain
+Sylhet,13,0.0509,11,-0.0
+PIMA,13,0.0331,11,0.0003
+BreastCancer,12,0.0394,11,-0.0001
+HeartDisease,13,0.0709,11,0.0005

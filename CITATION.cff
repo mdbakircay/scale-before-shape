@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the accompanying article."
+title: "Replication package for: Failure Masking and Scale Control in Tabular Preprocessing Benchmarks"
+abstract: >-
+  Code, per-fold results, failure log and tooling probes for a tabular
+  preprocessing benchmark of 38,750 scheduled fit and evaluation attempts across
+  four public datasets, 25 classifiers and eight preprocessing conditions. Every
+  execution failure is logged rather than masked, and feature scale is controlled
+  explicitly so that contrasts against the scale-only control isolate
+  distributional shape.
+type: software
+authors:
+  - given-names: Murat
+    family-names: Demir
+    orcid: "https://orcid.org/0000-0003-4407-9673"
+    affiliation: >-
+      Department of Electrical and Electronics Engineering, Faculty of
+      Engineering and Architecture, Izmir Bakircay University, Izmir, Turkiye
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22883006
+    description: Concept DOI, resolves to the latest version
+version: 1.1.0
+date-released: "2026-10-07"
+license: MIT
+keywords:
+  - benchmarking integrity
+  - failure masking
+  - tabular preprocessing
+  - power transformations
+  - equivalence testing
+  - reproducibility
+
+preferred-citation:
+  type: article
+  title: "Failure Masking and Scale Control in Tabular Preprocessing Benchmarks"
+  authors:
+    - given-names: Murat
+      family-names: Demir
+      orcid: "https://orcid.org/0000-0003-4407-9673"
+  year: 2026
+  notes: "Under review"

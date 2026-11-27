@@ -1,0 +1,24 @@
+dataset,reference,condition,mean_difference,raw_p,holm_p,cohens_dz,effect,significant
+Sylhet,S5 std,S0 raw,-0.0276,0.02806,0.16834,-0.358,small,False
+Sylhet,S5 std,S1 poly,-0.0266,0.72574,1.0,-0.296,small,False
+Sylhet,S5 std,S2 BC,-0.0,0.63748,1.0,-0.011,negligible,False
+Sylhet,S5 std,S3 YJ,-0.0001,0.50636,1.0,-0.136,negligible,False
+Sylhet,S5 std,S4 QT,-0.0006,0.77592,1.0,-0.082,negligible,False
+Sylhet,S5 std,S6 rob,-0.0013,0.72388,1.0,-0.178,negligible,False
+PIMA,S5 std,S0 raw,-0.0203,0.00378,0.01889,-0.445,small,True
+PIMA,S5 std,S1 poly,-0.029,1e-05,7e-05,-0.624,medium,True
+PIMA,S5 std,S2 BC,-0.0016,0.46542,0.75859,-0.201,small,False
+PIMA,S5 std,S3 YJ,-0.0024,0.14854,0.44561,-0.305,small,False
+PIMA,S5 std,S4 QT,-0.0068,0.00514,0.02056,-0.702,medium,True
+PIMA,S5 std,S6 rob,0.0004,0.3793,0.75859,0.081,negligible,False
+BreastCancer,S5 std,S0 raw,-0.0325,0.00429,0.02143,-0.491,small,True
+BreastCancer,S5 std,S2 BC,-0.0002,0.76518,1.0,-0.034,negligible,False
+BreastCancer,S5 std,S3 YJ,0.0004,0.77813,1.0,0.076,negligible,False
+BreastCancer,S5 std,S4 QT,-0.002,0.06896,0.27584,-0.429,small,False
+BreastCancer,S5 std,S6 rob,-0.0009,0.77703,1.0,-0.234,small,False
+HeartDisease,S5 std,S0 raw,-0.0392,0.02987,0.09984,-0.504,medium,False
+HeartDisease,S5 std,S1 poly,-0.0552,0.00028,0.00167,-0.628,medium,True
+HeartDisease,S5 std,S2 BC,0.0017,0.32188,0.32188,0.211,small,False
+HeartDisease,S5 std,S3 YJ,0.0053,0.02496,0.09984,0.485,small,False
+HeartDisease,S5 std,S4 QT,0.0041,0.01646,0.08232,0.535,medium,False
+HeartDisease,S5 std,S6 rob,0.0029,0.07354,0.14709,0.385,small,False
